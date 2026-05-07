@@ -1,0 +1,17 @@
+[project]
+name = "propcontext-mcp"
+version = "1.0.0"
+description = "MCP server for Bangalore real estate — 2,700+ RERA-verified projects with pricing, commute data, and site visit booking"
+readme = "README.md"
+license = { text = "MIT" }
+keywords = ["mcp", "real-estate", "bangalore", "rera", "india", "property"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Internet :: WWW/HTTP",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.urls]
+Homepage = "https://homepins.in"
+Server = "https://propcontext-production.up.railway.app/mcp"
